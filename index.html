@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartBioAttend360</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eef2ff;
+      text-align: center;
+      padding: 25px;
+    }
+
+    .container {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      max-width: 400px;
+      margin: 30px auto;
+      box-shadow: 0 4px 12px #cccccc;
+    }
+
+    h1 { color: #243b80; }
+    p { color: #555; }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      background: #3157c8;
+      color: white;
+      font-size: 17px;
+    }
+
+    button:active { background: #172e78; }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>SmartBioAttend360</h1>
+    <h3>Smart Attendance Management System</h3>
+
+    <p>Welcome to College Attendance App!</p>
+
+    <button onclick="login('Student')">
+      Student Login
+    </button>
+
+    <button onclick="login('Teacher')">
+      Teacher Login
+    </button>
+
+    <button onclick="login('Admin')">
+      Admin Login
+    </button>
+
+    <p id="message"></p>
+  </div>
+
+  <script>
+    function login(role) {
+      document.getElementById("message").innerText =
+        role + " Login Selected!";
+    }
+  </script>
+</body>
+</html>
